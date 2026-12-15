@@ -2,7 +2,7 @@
 
 An end-to-end exploratory data analysis and visualization project built in **Microsoft Excel**, analyzing **10,000 adult patient records (2018–2023)** to uncover how medical conditions vary across age groups, gender, admission types, and billing segments.
 
-![Dashboard Preview](assets/dashboard_preview.png)
+
 
 ## 🚀 Project Objective
 To transform raw hospital admission records into a structured, insight-driven demographic study—identifying high-risk patient segments, cleaning inconsistent date and categorical formats, and presenting actionable healthcare patterns through an executive Excel dashboard.
